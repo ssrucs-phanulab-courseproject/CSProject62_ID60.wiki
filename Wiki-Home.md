@@ -1,5 +1,7 @@
 Welcome to the CSProject62_ID60 wiki!
 
+This main Wiki /Knowledge Based Directory page features all 9 CS senior projects for semester 2/2562-1/2563. Subdirectory of this Wiki page is for respective students write-up, etc. As for the manual accompanying the program delivery, the same is featured on "readthedoc.org"
+
 
 
 Project No.	Project ID		Infrastructure Tags	Domain Tags
